@@ -1,0 +1,463 @@
+{
+  "audit/check_alarms.py": [
+    "audit/check_alarms.py"
+  ],
+  "audit/check_order.py": [
+    "audit/check_order.py"
+  ],
+  "audit/recheck_fields.py": [
+    "audit/recheck_fields.py"
+  ],
+  "config/pinned_authors.json": [
+    "external/pinned_authors.json",
+    "extra/pinned_authors.json"
+  ],
+  "engine/budgets/run_budget2.py": [
+    "study/single/work/residual_minimal_budget2_20261014/run_budget2.py",
+    "external/engine/work/residual_minimal_budget2_20261014/run_budget2.py",
+    "extra/engine/work/residual_minimal_budget2_20261014/run_budget2.py"
+  ],
+  "engine/comparisons/run.py": [
+    "study/single/work/pair_primary_round1/run.py",
+    "external/engine/work/pair_primary_round1/run.py",
+    "extra/engine/work/pair_primary_round1/run.py"
+  ],
+  "engine/controls/run_default_objectives.py": [
+    "study/single/work/manuscript_residual_20261013/run_default_objectives.py",
+    "external/engine/work/manuscript_residual_20261013/run_default_objectives.py",
+    "extra/engine/work/manuscript_residual_20261013/run_default_objectives.py"
+  ],
+  "engine/controls/run_minimal_controls.py": [
+    "study/single/work/manuscript_residual_20261013/run_minimal_controls.py",
+    "external/engine/work/manuscript_residual_20261013/run_minimal_controls.py",
+    "extra/engine/work/manuscript_residual_20261013/run_minimal_controls.py"
+  ],
+  "engine/d6/run_d6.py": [
+    "study/single/work/residual_d6_20261014/run_d6.py",
+    "external/engine/work/residual_d6_20261014/run_d6.py",
+    "extra/engine/work/residual_d6_20261014/run_d6.py"
+  ],
+  "engine/decoder/run_exact_extension.py": [
+    "study/single/work/residual_decoder_upgrade_20261014/run_exact_extension.py",
+    "external/engine/work/residual_decoder_upgrade_20261014/run_exact_extension.py",
+    "extra/engine/work/residual_decoder_upgrade_20261014/run_exact_extension.py"
+  ],
+  "engine/decoder/run_upgrade.py": [
+    "study/single/work/residual_decoder_upgrade_20261014/run_upgrade.py",
+    "external/engine/work/residual_decoder_upgrade_20261014/run_upgrade.py",
+    "extra/engine/work/residual_decoder_upgrade_20261014/run_upgrade.py"
+  ],
+  "engine/decoder_search/run_exploration.py": [
+    "study/single/work/residual_decoder_budget14_20261014/run_exploration.py",
+    "external/engine/work/residual_decoder_budget14_20261014/run_exploration.py",
+    "extra/engine/work/residual_decoder_budget14_20261014/run_exploration.py"
+  ],
+  "engine/estimation/core.py": [
+    "study/single/work/constraint_repair_20261015/core.py",
+    "external/engine/work/constraint_repair_20261015/core.py",
+    "extra/engine/work/constraint_repair_20261015/core.py"
+  ],
+  "engine/estimation/regression.py": [
+    "study/single/work/constraint_repair_20261015/regression.py",
+    "external/engine/work/constraint_repair_20261015/regression.py",
+    "extra/engine/work/constraint_repair_20261015/regression.py"
+  ],
+  "engine/geometry/run_supplement.py": [
+    "study/single/outputs/manuscript_review_revision_preserved_20261013/supplemental_revision/geometry_clock/run_supplement.py",
+    "external/engine/outputs/manuscript_review_revision_preserved_20261013/supplemental_revision/geometry_clock/run_supplement.py",
+    "extra/engine/outputs/manuscript_review_revision_preserved_20261013/supplemental_revision/geometry_clock/run_supplement.py"
+  ],
+  "engine/models/author_models.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/author_models.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/author_models.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/author_models.py"
+  ],
+  "engine/models/common.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/common.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/common.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/common.py"
+  ],
+  "engine/models/data_and_prior.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/data_and_prior.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/data_and_prior.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/data_and_prior.py"
+  ],
+  "engine/models/experiment_io.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/experiment_io.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/experiment_io.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/experiment_io.py"
+  ],
+  "engine/models/fine_channel.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/fine_channel.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/fine_channel.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/fine_channel.py"
+  ],
+  "engine/models/grid_baselines_v4.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/grid_baselines_v4.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/grid_baselines_v4.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/grid_baselines_v4.py"
+  ],
+  "engine/models/mechanism.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/mechanism.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/mechanism.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/mechanism.py"
+  ],
+  "engine/models/paper_baselines.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/paper_baselines.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/paper_baselines.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/paper_baselines.py"
+  ],
+  "engine/models/protocol.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/protocol.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/protocol.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/protocol.py"
+  ],
+  "engine/models/residual_prior.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/residual_prior.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/residual_prior.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/upgrade/residual_prior.py"
+  ],
+  "engine/primary/run_residual_primary.py": [
+    "study/single/work/residual_primary_20261013/code/run_residual_primary.py",
+    "external/engine/work/residual_primary_20261013/code/run_residual_primary.py",
+    "extra/engine/work/residual_primary_20261013/code/run_residual_primary.py"
+  ],
+  "engine/residuals/run_residual_supplement.py": [
+    "study/single/work/residual_supplement_20261013/run_residual_supplement.py",
+    "external/engine/work/residual_supplement_20261013/run_residual_supplement.py",
+    "extra/engine/work/residual_supplement_20261013/run_residual_supplement.py"
+  ],
+  "engine/runtime/completion_env.py": [
+    "study/single/work/comprehensive_completion_20261016/completion_env.py",
+    "external/engine/work/comprehensive_completion_20261016/completion_env.py",
+    "extra/engine/work/comprehensive_completion_20261016/completion_env.py"
+  ],
+  "engine/selection/explore.py": [
+    "study/single/work/residual_selection_budget14_20261015/explore.py",
+    "external/engine/work/residual_selection_budget14_20261015/explore.py",
+    "extra/engine/work/residual_selection_budget14_20261015/explore.py"
+  ],
+  "engine/solver/guard.py": [
+    "study/single/work/solver_completion_20261015/guard.py",
+    "external/engine/work/solver_completion_20261015/guard.py",
+    "extra/engine/work/solver_completion_20261015/guard.py"
+  ],
+  "engine/solver/runtime.py": [
+    "study/single/work/solver_completion_20261015/runtime.py",
+    "external/engine/work/solver_completion_20261015/runtime.py",
+    "extra/engine/work/solver_completion_20261015/runtime.py"
+  ],
+  "engine/solver/simple_references.py": [
+    "study/single/work/solver_completion_20261015/simple_references.py",
+    "external/engine/work/solver_completion_20261015/simple_references.py",
+    "extra/engine/work/solver_completion_20261015/simple_references.py"
+  ],
+  "engine/solver/solver.py": [
+    "study/single/work/solver_completion_20261015/solver.py",
+    "external/engine/work/solver_completion_20261015/solver.py",
+    "extra/engine/work/solver_completion_20261015/solver.py"
+  ],
+  "engine/stress/run_stress.py": [
+    "study/single/work/next_round/stress/run_stress.py",
+    "external/engine/work/next_round/stress/run_stress.py",
+    "extra/engine/work/next_round/stress/run_stress.py"
+  ],
+  "engine/training/baseline_validation.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/baseline_validation.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/baseline_validation.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/baseline_validation.py"
+  ],
+  "engine/training/inference.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/inference.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/inference.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/inference.py"
+  ],
+  "engine/training/model_upgrade.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/model_upgrade.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/model_upgrade.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/model_upgrade.py"
+  ],
+  "engine/training/round_common.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/round_common.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/round_common.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/round_common.py"
+  ],
+  "engine/training/split_lock.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/split_lock.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/split_lock.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/split_lock.py"
+  ],
+  "engine/training/ternary_old.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/additional_ue/ternary_old.py"
+  ],
+  "engine/training/validate_models.py": [
+    "study/single/outputs/manuscript_20261012/primary_artifact/project/work/next_round/validate_models.py",
+    "external/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/validate_models.py",
+    "extra/engine/outputs/manuscript_20261012/primary_artifact/project/work/next_round/validate_models.py"
+  ],
+  "engine/transfer/external.py": [
+    "study/single/work/reviewer_completion_20261015/external.py",
+    "external/engine/work/reviewer_completion_20261015/external.py",
+    "extra/engine/work/reviewer_completion_20261015/external.py"
+  ],
+  "engine/transfer/external_data.py": [
+    "study/single/work/reviewer_completion_20261015/external_data.py",
+    "external/engine/work/reviewer_completion_20261015/external_data.py",
+    "extra/engine/work/reviewer_completion_20261015/external_data.py"
+  ],
+  "engine/transfer/supplement_runtime.py": [
+    "study/single/work/reviewer_completion_20261015/supplement_runtime.py",
+    "external/engine/work/reviewer_completion_20261015/supplement_runtime.py",
+    "extra/engine/work/reviewer_completion_20261015/supplement_runtime.py"
+  ],
+  "engine/trend/run_trend.py": [
+    "study/single/work/residual_trend_filter_20261014/run_trend.py",
+    "external/engine/work/residual_trend_filter_20261014/run_trend.py",
+    "extra/engine/work/residual_trend_filter_20261014/run_trend.py"
+  ],
+  "external/audit.py": [
+    "external/audit.py"
+  ],
+  "external/authors.py": [
+    "external/authors.py"
+  ],
+  "external/compare_case.py": [
+    "external/compare_case.py"
+  ],
+  "external/experiment.py": [
+    "external/experiment.py"
+  ],
+  "external/fetch_authors.py": [
+    "external/fetch_authors.py"
+  ],
+  "external/parallel.py": [
+    "external/parallel.py"
+  ],
+  "external/prepare.py": [
+    "external/prepare.py"
+  ],
+  "external/records.py": [
+    "external/records.py"
+  ],
+  "external/rerun.py": [
+    "external/rerun.py"
+  ],
+  "external/single.py": [
+    "external/single.py"
+  ],
+  "extra/audit.py": [
+    "extra/audit.py"
+  ],
+  "extra/authors.py": [
+    "extra/authors.py"
+  ],
+  "extra/compare_case.py": [
+    "extra/compare_case.py"
+  ],
+  "extra/experiment.py": [
+    "extra/experiment.py"
+  ],
+  "extra/fetch_authors.py": [
+    "extra/fetch_authors.py"
+  ],
+  "extra/parallel.py": [
+    "extra/parallel.py"
+  ],
+  "extra/prepare.py": [
+    "extra/prepare.py"
+  ],
+  "extra/records.py": [
+    "extra/records.py"
+  ],
+  "extra/rerun.py": [
+    "extra/rerun.py"
+  ],
+  "extra/restore.py": [
+    "extra/restore.py"
+  ],
+  "extra/single.py": [
+    "extra/single.py"
+  ],
+  "layout_tables.py": [
+    "layout_tables.py"
+  ],
+  "run_replay.py": [
+    "run_replay.py"
+  ],
+  "source_checks.py": [
+    "source_checks.py",
+    "external/source_checks.py",
+    "extra/source_checks.py"
+  ],
+  "study/ablate.py": [
+    "study/ablate.py"
+  ],
+  "study/affine.py": [
+    "study/affine.py"
+  ],
+  "study/analysis.py": [
+    "study/analysis.py"
+  ],
+  "study/bound.py": [
+    "study/bound.py"
+  ],
+  "study/certify.py": [
+    "study/certify.py"
+  ],
+  "study/channels.py": [
+    "study/channels.py"
+  ],
+  "study/check.py": [
+    "study/check.py"
+  ],
+  "study/check_calibration.py": [
+    "study/check_calibration.py"
+  ],
+  "study/check_claims.py": [
+    "study/check_claims.py"
+  ],
+  "study/check_fair.py": [
+    "study/check_fair.py"
+  ],
+  "study/context.py": [
+    "study/context.py"
+  ],
+  "study/crossed.py": [
+    "study/crossed.py"
+  ],
+  "study/deficit.py": [
+    "study/deficit.py"
+  ],
+  "study/delay.py": [
+    "study/delay.py"
+  ],
+  "study/delay_data.py": [
+    "study/delay_data.py"
+  ],
+  "study/delay_summary.py": [
+    "study/delay_summary.py"
+  ],
+  "study/device_example.py": [
+    "study/device_example.py"
+  ],
+  "study/distinct.py": [
+    "study/distinct.py"
+  ],
+  "study/e_tables.py": [
+    "study/e_tables.py"
+  ],
+  "study/earlier.py": [
+    "study/earlier.py"
+  ],
+  "study/event_fit.py": [
+    "study/event_fit.py"
+  ],
+  "study/exact.py": [
+    "study/exact.py"
+  ],
+  "study/excursion_table.py": [
+    "study/excursion_table.py"
+  ],
+  "study/experiment.py": [
+    "study/experiment.py"
+  ],
+  "study/extra_tables.py": [
+    "study/extra_tables.py"
+  ],
+  "study/extract.py": [
+    "study/extract.py"
+  ],
+  "study/factorial.py": [
+    "study/factorial.py"
+  ],
+  "study/fair.py": [
+    "study/fair.py"
+  ],
+  "study/field.py": [
+    "study/field.py"
+  ],
+  "study/independent.py": [
+    "study/independent.py"
+  ],
+  "study/joint_control.py": [
+    "study/joint_control.py"
+  ],
+  "study/limit_test.py": [
+    "study/limit_test.py"
+  ],
+  "study/local_refit.py": [
+    "study/local_refit.py"
+  ],
+  "study/oscar_device.py": [
+    "study/oscar_device.py"
+  ],
+  "study/oscar_refresh.py": [
+    "study/oscar_refresh.py"
+  ],
+  "study/pair_summary.py": [
+    "study/pair_summary.py"
+  ],
+  "study/pair_test.py": [
+    "study/pair_test.py"
+  ],
+  "study/pathways.py": [
+    "study/pathways.py"
+  ],
+  "study/precision.py": [
+    "study/precision.py"
+  ],
+  "study/recheck.py": [
+    "study/recheck.py"
+  ],
+  "study/records.py": [
+    "study/records.py"
+  ],
+  "study/rental.py": [
+    "study/rental.py"
+  ],
+  "study/rental_controls.py": [
+    "study/rental_controls.py"
+  ],
+  "study/rental_table.py": [
+    "study/rental_table.py"
+  ],
+  "study/replay_prior.py": [
+    "study/replay_prior.py"
+  ],
+  "study/rivals.py": [
+    "study/rivals.py"
+  ],
+  "study/same_reports.py": [
+    "study/same_reports.py"
+  ],
+  "study/shift.py": [
+    "study/shift.py"
+  ],
+  "study/sign_limit.py": [
+    "study/sign_limit.py"
+  ],
+  "study/signed.py": [
+    "study/signed.py"
+  ],
+  "study/singleton.py": [
+    "study/singleton.py"
+  ],
+  "study/supp_tables.py": [
+    "study/supp_tables.py"
+  ],
+  "study/tables.py": [
+    "study/tables.py"
+  ],
+  "study/trip_data.py": [
+    "study/trip_data.py"
+  ],
+  "study/trip_sensor.py": [
+    "study/trip_sensor.py"
+  ],
+  "study/ue_pair.py": [
+    "study/ue_pair.py"
+  ],
+  "verify_replay.py": [
+    "verify_replay.py"
+  ]
+}

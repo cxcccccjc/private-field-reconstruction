@@ -1,106 +1,50 @@
-# Prediction-Centered Private Field Reconstruction for Mobile Crowdsensing
+# PCFR
 
-[中文说明](README.zh-CN.md)
+**Reconstructing Time-Varying Fields From Locally Private Mobile Crowdsensing Reports**
 
-**Public experiment-code repository** for *Prediction-Centered Private Field
-Reconstruction for Mobile Crowdsensing*. The proposed method is named **our**
-in the manuscript.
+[中文说明](README.zh-CN.md) · [Experiment guide](docs/experiments.md) · [Sources and attribution](docs/sources.md)
 
-The method centers sensing values on a frozen public neural forecast, encodes
-complete events through a ten-state local randomizer, and reconstructs fine-time
-fields from complementary coarse partitions. Base and auxiliary estimators use
-the same reports and a mixture weight calibrated on preceding public data.
-The neural forecast remains the encoding center throughout acquisition.
+Prediction-centered field reconstruction (PCFR) estimates a time-varying field from irregular observations. In each window, every registered device sends one randomized report, including devices with no measurement. Staggered partitions encode sampling times. Signed keys encode deviations from a forecast shared by the devices and the server.
 
-## Installation
+The server estimates sampling patterns from key frequencies and reconstructs the field from signed counts. It can test for a local departure when a window closes and refine the curve at the end of an episode.
 
-Use Python **3.12**. CPU execution is supported.
+## Run an example
+
+Use Python 3.12. The device example requires only the standard library. It enumerates the allowed messages and checks their conditional probabilities and both moment identities.
 
 ```bash
 git clone https://github.com/cxcccccjc/private-field-reconstruction.git
 cd private-field-reconstruction
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# Linux/macOS: source .venv/bin/activate
-python -m pip install -r requirements.txt
-python scripts/fetch_author_sources.py
+python study/device_example.py
 ```
 
-The final command retrieves the pinned author-code dependencies and checks their
-contents. TIME-DMF is downloaded from its authors' repository. TTDI source is
-included with its MIT notice. For CPU-only Torch, its official CPU wheel index
-can be used to install `torch==2.8.0` before the remaining requirements.
-
-## What is included
-
-| Directory | Contents |
-|---|---|
-| `reproduction/experiment_source/` | Event randomization, public prediction, reconstruction, baseline adapters, primary experiments, ablations, stress, cost, and matched-control/calibration experiments |
-| `reproduction/selection_source/` | Candidate grids, public calibration, and solver selection |
-| `reproduction/run_numeric_example.py` | Full numerical inference runner accepting a separately supplied local input archive |
-| `reproduction/default_context.py` | Retained neural-context selection rule |
-| `figure_source/` | Manuscript experimental plotting code and house style |
-| `statistics/` | Paired comparison, scalar verification, and conditional information analysis |
-| `results/matched_controls/reproduce_tables.py` | Metric/table recomputation from separately supplied predictions |
-| `third_party/` | Pinned source references, license notices, and official dataset metadata |
-
-This is a **code-only release**. Sensor records, trained checkpoints, private-report
-packets, prediction arrays, experiment result tables, and manuscript files are
-not distributed here. Historical source paths are preserved so the recorded
-experimental inputs can be restored in their original locations.
-
-## Run an inference example with local inputs
+For a complete synthetic example, install the numerical dependencies in a fresh virtual environment.
 
 ```bash
-python reproduction/run_numeric_example.py --input-archive /path/to/numeric_example_project.zip
+python -m pip install -r requirements-core.txt
+python examples/reconstruct.py
+python -m unittest discover -s tests -v
 ```
 
-For comparison against separately supplied expected arrays, add
-`--check /path/to/arrays.npz`. An extracted project can instead be passed using
-`--project-root /path/to/project`. On Windows a short `--extract-dir` can be used.
+The example simulates a site with 2,048 device slots, eight calibration episodes and two test episodes. It uses a fixed analytic forecast and a privacy budget of 1. The code generates signed reports, removes the test observations from the estimator input, fits the two estimators on public episodes, and evaluates simultaneous bounds for 19 intervals in both directions. Its RMSE describes the synthetic example only.
 
-The runner generates the public neural rollout, simulates events and D10 reports,
-fits Base and Auxiliary, and computes the final publicly weighted reconstruction.
-It uses a frozen network. Training, calibration, and large-suite execution remain
-separate entry points described in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).
+## Implementation
 
-## Plotting and statistical analysis
+| Component | Entry point |
+| --- | --- |
+| Single-device encoding and count aggregation | [study/device_example.py](study/device_example.py) |
+| Event simulation and randomized reports | [study/records.py](study/records.py) · [study/signed.py](study/signed.py) |
+| Public calibration and temporal reconstruction | [study/context.py](study/context.py) · [study/field.py](study/field.py) |
+| Local departures and report replacement | [study/certify.py](study/certify.py) · [study/exact.py](study/exact.py) |
+| Neural forecast and comparison methods | [engine/](engine/) · [study/channels.py](study/channels.py) |
+| Independent replays and paired comparisons | [study/independent.py](study/independent.py) · [study/analysis.py](study/analysis.py) |
+| Source transfer and delayed reference data | [external/](external/) · [extra/](extra/) · [study/delay.py](study/delay.py) |
+| Verification of reported results | [study/check_claims.py](study/check_claims.py) · [audit/](audit/) |
 
-After supplying the CSV inputs under `figure_source/data/`:
+## Reproduce the experiments
 
-```bash
-python figure_source/render.py
-```
+This repository distributes source code. The two examples above run without research data or trained weights. The full experiments require the separate numerical bundle containing the registered inputs, reference results, and model checkpoints. Its identifiers and the commands for each experiment are in the [experiment guide](docs/experiments.md).
 
-The code retains the manuscript palette, panel geometry, legends, and axes.
-Times New Roman should be installed to match the original typography. Outputs
-are written to `figure_source/figures/`.
+The comparison covers TIME-DMF, TTDI, OSCAR, PCKV-GRR, PCKV-UE, OUE, HR and Subset. The acquisition process is simulated on measured reference series. Device participation and the randomized reports are simulated.
 
-After supplying the matched-control prediction directory and metadata:
-
-```bash
-python results/matched_controls/reproduce_tables.py --directory /path/to/matched_controls
-```
-
-This recomputes the NRMSE, MAE, shape, increment, tail, and physical-error tables.
-The `statistics/paired_bootstrap.py` and `statistics/verify_paired_bootstrap.py`
-scripts similarly operate on the named local metric CSVs and paired block draws.
-
-The conditional information calculation requires no sensor dataset:
-
-```bash
-python statistics/geometry_information.py
-python statistics/plot_geometry_information.py
-```
-
-## Data and attribution
-
-The principal measured fields are UCI's **Metro Interstate Traffic Volume**,
-**Beijing Multi-Site Air Quality**, and **Occupancy Detection**. Crowd acquisition,
-participation, and privacy randomization are simulated. Official source pages,
-DOIs, and download URLs are in `third_party/datasets.json`.
-
-See [THIRD_PARTY.md](THIRD_PARTY.md) for author-source commits and adapter
-boundaries. External software and datasets retain their original terms.
-No project-wide reuse license has been selected for the original research code.
-
+The implementation supports research and numerical evaluation. Authenticated transmission slots, network metadata protection and privacy accounting across repeated releases are deployment responsibilities.

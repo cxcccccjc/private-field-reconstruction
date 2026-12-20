@@ -1,0 +1,42 @@
+[
+  {
+    "repository": "JLUDhhh/Time-DMF",
+    "commit": "81119ed33ff8b0f4c976b87311a9393db2dec5d4",
+    "path": "model_package/Mamba.py",
+    "sha256": "9dedf05a64ce4fa5886e90c65a3baa396ac216f1b314b56dc098d8d026b3b466",
+    "download_url": "https://raw.githubusercontent.com/JLUDhhh/Time-DMF/81119ed33ff8b0f4c976b87311a9393db2dec5d4/model_package/Mamba.py",
+    "redistribution": "omit source, pinned local download",
+    "upstream_sha256": "7ffdec684e4c45c2b6e776659c49f389a39c7996d9c694666d4dfb0f74d50c59",
+    "normalization": "Normalize CRLF to LF and append one LF for historical checkout compatibility."
+  },
+  {
+    "repository": "JLUDhhh/Time-DMF",
+    "commit": "81119ed33ff8b0f4c976b87311a9393db2dec5d4",
+    "path": "model_package/mamba_dmf_module.py",
+    "sha256": "b4971920daa97929a77cd44d102dc80cb012a3117fc4e22313f2e638a66db2af",
+    "download_url": "https://raw.githubusercontent.com/JLUDhhh/Time-DMF/81119ed33ff8b0f4c976b87311a9393db2dec5d4/model_package/mamba_dmf_module.py",
+    "redistribution": "omit source, pinned local download",
+    "upstream_sha256": "505203f3a6a1238ab57db38dcaecc4b77315f2487d9ed8a9eecabc1de2144ba6",
+    "normalization": "Normalize CRLF to LF and append one LF for historical checkout compatibility."
+  },
+  {
+    "repository": "fuxiangwan/TTDI",
+    "commit": "31e9e689dab00a07ffa1f5dd56ba5edae61118db",
+    "path": "compared_experiment/alg/TTDI.py",
+    "sha256": "6d84aa88b71a5a066df117ff640db41565ee35998f5b039197b8a7aa2c2e0c26",
+    "download_url": "https://raw.githubusercontent.com/fuxiangwan/TTDI/31e9e689dab00a07ffa1f5dd56ba5edae61118db/compared_experiment/alg/TTDI.py",
+    "redistribution": "MIT, retain LICENSE",
+    "upstream_sha256": "8c2f8c5de0fb3ebc086f8131fd5bcb92b884aef17c198e637d21fa8953843123",
+    "normalization": "Normalize CRLF to LF and append one LF for historical checkout compatibility."
+  },
+  {
+    "repository": "fuxiangwan/TTDI",
+    "commit": "31e9e689dab00a07ffa1f5dd56ba5edae61118db",
+    "path": "LICENSE",
+    "sha256": "2600f101ef78772cd0f6ac66c992be398d4b60827c4acbc1ea57b27a29aee810",
+    "download_url": "https://raw.githubusercontent.com/fuxiangwan/TTDI/31e9e689dab00a07ffa1f5dd56ba5edae61118db/LICENSE",
+    "redistribution": "MIT license fetched with local source; vendor source excluded from artifact",
+    "upstream_sha256": "dddb4cbef7d6eb2c7008393999c2355e6eef783d1a8a9acda479557e9b438749",
+    "normalization": "Normalize CRLF to LF and append one LF for historical checkout compatibility."
+  }
+]
